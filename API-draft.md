@@ -1,4 +1,6 @@
+
 | Resource       | Methods    | Description      |
+| -------------- | ---------- | ---------------- |
 | /              | GET        | root links       |
 | /users         | POST       | registration     |
 | /problems      | POST, GET? | report a problem, list all?   |
